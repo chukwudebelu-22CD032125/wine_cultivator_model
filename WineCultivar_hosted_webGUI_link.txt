@@ -1,0 +1,6 @@
+Name: Chukwudebelu Chiziterem
+Matric Number: 22CD032125
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model Persistence Method Used: Joblib
+Live URL of Hosted Application: https://wine-cultivator-model.onrender.com
+GitHub Repository Link: https://github.com/chukwudebelu-22CD032125/wine-cultivator-model
